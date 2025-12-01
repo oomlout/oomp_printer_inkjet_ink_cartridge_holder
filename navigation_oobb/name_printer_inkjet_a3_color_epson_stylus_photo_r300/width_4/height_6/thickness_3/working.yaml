@@ -1,0 +1,44 @@
+classification: project
+color: oomp_printer_inkjet_ink_cartridge_holder
+description_extra: cartridge_holder_1_multiple_extra
+description_main: printer_inkjet_a3_color_epson_stylus_photo_r300_4_width_6_height_3_mm_depth
+full_rotations:
+- 0
+- 0
+- 0
+full_shift:
+- 0
+- 0
+- 0
+id: project_github_oomlout_oomp_printer_inkjet_ink_cartridge_holder_printer_inkjet_a3_color_epson_stylus_photo_r300_4_width_6_height_3_mm_depth_cartridge_holder_1_multiple_extra
+id_oobb: oobb_part_oomp_printer_inkjet_ink_cartridge_holder_printer_inkjet_a3_color_epson_stylus_photo_r300_4_width_6_height_3_mm_depth_cartridge_holder_1_multiple_extra
+kwargs:
+  cartridge_multiple: 1
+  extra: cartridge_holder_1_multiple
+  filter: ''
+  height: 6
+  modes:
+  - 3dpr
+  navigation: true
+  oomp_classification: project
+  oomp_color: oomp_printer_inkjet_ink_cartridge_holder
+  oomp_description_extra: cartridge_holder_1_multiple_extra
+  oomp_description_main: printer_inkjet_a3_color_epson_stylus_photo_r300_4_width_6_height_3_mm_depth
+  oomp_manufacturer: ''
+  oomp_mode: project
+  oomp_part_number: ''
+  oomp_run: true
+  oomp_size: oomlout
+  oomp_type: github
+  overwrite: true
+  printer: printer_inkjet_a3_color_epson_stylus_photo_r300
+  thickness: 3
+  typ: all
+  type: oomp_printer_inkjet_ink_cartridge_holder_printer_inkjet_a3_color_epson_stylus_photo_r300
+  width: 4
+manufacturer: ''
+name: printer_inkjet_a3_color_epson_stylus_photo_r300
+part_number: ''
+project_name: C:\gh\oomp_printer_inkjet_ink_cartridge_holder
+size: oomlout
+type: github
